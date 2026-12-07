@@ -78,7 +78,7 @@ header .menu{display:none;width:30px;height:20px;margin-top:12px;background:line
 .news .en span{display:block;padding-left:70px}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
 .card{text-align:center;font-size:13px;line-height:1.8}
-.card img{width:200px;height:200px;border-radius:50%;object-fit:cover;margin:0 auto 26px;transition:.3s}
+.card img{width:100%;height:auto;aspect-ratio:1280/670;border-radius:14px;object-fit:cover;background:var(--gray);margin:0 0 20px;transition:.3s}
 .card:hover img{opacity:.8}
 .card time{display:block;color:var(--muted);font-size:11px;letter-spacing:.1em}
 .card h3{font-weight:400;font-size:13px;letter-spacing:.08em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
@@ -165,6 +165,9 @@ header .menu{display:none;width:30px;height:20px;margin-top:12px;background:line
 .history li{display:grid;grid-template-columns:110px 1fr;padding:3px 0}
 .history b{font-weight:400;color:var(--muted)}
 .teacher .d4{position:absolute;right:2%;top:-90px;width:150px}
+.message{max-width:640px;margin:90px auto 0;padding:46px 24px 0;text-align:center;font-family:var(--hand);font-size:14.5px;line-height:2.3;background:linear-gradient(90deg,var(--pink-line) 50%,transparent 0) top center/8px 1px repeat-x}
+.message .lead{font-size:21px;letter-spacing:.22em;color:var(--pink);margin-bottom:22px}
+.message .sign{margin-top:20px;font-size:13px;color:var(--muted);letter-spacing:.3em}
 
 /* よくある質問 */
 .faq{padding-bottom:140px}
@@ -221,7 +224,7 @@ header .menu{border:0;background-color:transparent;cursor:pointer;padding:0}
   .news .en span{padding-left:50px}
   .cards{grid-template-columns:1fr 1fr;gap:30px 16px}
   .cards .card:nth-child(4){display:block}
-  .card img{width:140px;height:140px;margin-bottom:16px}
+  .card img{margin-bottom:12px;border-radius:10px}
   .morelink{padding:40px 0 90px}
   .concept,.points,.process,.lesson,.works,.video,.teacher,.faq{padding-bottom:90px}
   .concept .wrap{grid-template-columns:1fr;gap:110px;padding-left:0}
@@ -248,6 +251,10 @@ header .menu{border:0;background-color:transparent;cursor:pointer;padding:0}
   .teacher .en span{padding-left:60px}
   .teacher .d4{width:100px;top:-60px}
   .history li{grid-template-columns:90px 1fr}
+  .message{margin-top:60px;padding:36px 16px 0;font-size:13.5px;text-align:left}
+  .message .lead{font-size:18px;letter-spacing:.14em}
+  .message br{display:none}
+  .message .sign{text-align:right}
   .ways a{width:100%}
 }
 </style>
@@ -423,15 +430,20 @@ header .menu{border:0;background-color:transparent;cursor:pointer;padding:0}
     </div>
     <div style="padding-top:20px">
       <p class="name dash">北島 綾子<small>Ayako Kitajima</small></p>
-      <p>大学や専門学校で、長くファッションデザインを教えてきました<span class="check"></span>。フリーランスのデザイナーとして、デザインから製作までを手がけています。</p>
-      <p>2006年に、作り手のためのアトリエ「C.A.Dimple」を立ち上げ、若い作り手と企業をつなぐ活動を続けてきました。</p>
+      <p>短期大学とファッション専門学校でデザインを学び、アパレルメーカーのデザイナーに。20代半ばからは専門学校の講師を務めながら、フリーランスのデザイナーとして、服や雑貨の企画・デザイン・製作を手がけてきました。40代からは、カルチャースクールでも洋裁と手芸を教えています。</p>
+      <p>2006年に「C.A.Dimple」を設立。企業と若い作り手をつなぎ、作り手を育てる活動を続けながら、学びの場として「Dimple塾」を始めました。</p>
       <ul class="history">
-        <li><b>2006</b>コラボレーションアトリエ C.A.Dimple を設立</li>
+        <li><b>2006</b>C.A.Dimple を設立、Dimple塾を始める</li>
         <li><b>2007–2015</b>イムズ・福岡パルコ・福岡三越などで出店イベント</li>
-        <li><b>2012–</b>ハンドメイドで個性を生かす活動「f-pallet」に参加</li>
-        <li><b>2019–</b>YouTube「Dimple塾」を始める<span class="check"></span></li>
+        <li><b>2012–</b>クロバー株式会社の作り手支援グループ「f-pallet」顧問</li>
+        <li><b>2019–</b><span>YouTube「Dimple塾」を始める<span class="check"></span></span></li>
       </ul>
     </div>
+  </div>
+  <div class="message">
+    <p class="lead">ものづくりを通して、夢をかたちに。</p>
+    <p>デザインする楽しさ、学ぶ喜び、<br class="pc">そして自分の手で作品を生み出す感動を、<br>一人でも多くの方に伝えていきたい。<br>そんな思いを大切に、<br class="pc">これからも人とものづくりをつなぐ活動を続けていきます。</p>
+    <p class="sign">北島 綾子</p>
   </div>
 </section>
 
